@@ -1,7 +1,6 @@
 **"Dual-Balancing Attention Mechanism for Physics-Informed Neural Network"**
 
-## Introduction
-This repository contains the code and data for the research paper titled "Dual-Balancing Attention Mechanism for Physics-Informed Neural Network" published in *Engineering Computations*. The paper proposes an enhanced version of the Physics-Informed Neural Network (PINN), known as DBA-PINN, which addresses the gradient imbalance between the PDE residual loss and the condition-fitting losses and improves the predictive capabilities of PINNs.
+
 
 
 ## Abstract
