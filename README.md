@@ -1,2 +1,1 @@
-# DBA-PINN
-Implementation code of Dual-Balancing Attention Physics-Informed Neural Network (DBA-PINN)
+**"Dual-Balancing Attention Mechanism for Physics-Informed Neural Network"**
